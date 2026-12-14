@@ -168,6 +168,8 @@ Kuznets Curve]{style="font-weight: 700; font-size: 14pt;"}
 [with A. Patrick Behrer, R. Jisung Park and Paul Stainier]{style="font-weight: 700; font-size: 10pt;"}
 <br>
 
+<!-- * Investigates the causal effects of air pollution on work related injuries and  -->
+
 <!-- 
 [Impacts of Climate Extremes on Reproductive lives during the COVID-19 Pandemic]{style="font-weight: 700; font-size: 14pt;"}
 <br>
@@ -179,12 +181,16 @@ Kuznets Curve]{style="font-weight: 700; font-size: 14pt;"}
 [with Heather Huntington and Ezra Rwakazooba]{style="font-weight: 700; font-size: 10pt;"}
 <br>
 
+<!-- * Study the role of village forest dependence and political governance on sustainability practice development. -->
+
 [The Comprehensive Impacts of a National Inclusion Policy for Students with Disabilities]{style="font-weight: 700; font-size: 14pt;"}
 <br>
-[with [Virna Vidal Menezes](https://www.virnavidalmenezes.com)]{style="font-weight: 700; font-size: 10pt;"}
+[with [Virna Vidal Menezes](https://www.virnavidalmenezes.com) and Ramon Lima Ribeiro ]{style="font-weight: 700; font-size: 10pt;"}
 <br>
 [Funded by the Graduate Student Research Grant, Kellogg Institute for International Studies, University of Notre Dame]{style="font-style: italic; font-size: 10pt;"}
 <br>
+
+<!-- * We study the effects of the inclusion program expansion in the brazilian educational system on  -->
 
 <!-- 
 [Mortality paper]{style="font-weight: 900; font-size: 12pt;"}
