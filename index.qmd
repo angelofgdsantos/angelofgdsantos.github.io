@@ -25,11 +25,11 @@ grid:
 <div style="text-align: justify; font-weight: 400; font-size: 13pt;">
 
 
-I am a [Postdoctoral Fellow](https://www.pop.upenn.edu/bio/angelo-dos-santos) and [Penn Climate](https://climate.upenn.edu) Scholars Fellow at the University of Pennsylvania. I am also the Scientific Production Coordinator for the [DZC project](https://web.sas.upenn.edu/dzc-en/).
+I am a [Postdoctoral Researcher](https://www.pop.upenn.edu/bio/angelo-dos-santos) and [Penn Climate](https://climate.upenn.edu) Scholar at the University of Pennsylvania. I am also the Scientific Production Coordinator for the [DZC project](https://web.sas.upenn.edu/dzc-en/).
 
 I am an applied microeconomist working on development and environmental economics. 
 
-My research spans two broad areas: the drivers and governance of deforestation; and the effects of environmental exposures on human development, including the role of climate adaptation in mitigating them.
+My research spans two broad areas. The first is how communities and policies shape conservation. The second is the distribution and effects of environmental shocks on people, including the role of climate adaptation.
 
 Outside of research, I love spending time in nature and playing football.
 
